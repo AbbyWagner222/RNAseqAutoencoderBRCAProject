@@ -1,0 +1,6 @@
+__pycache__/
+GDCdata/
+MANIFEST.txt
+data/*.csv
+*.rds
+.ipynb_checkpoints/
